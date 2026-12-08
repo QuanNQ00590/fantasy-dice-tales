@@ -18,7 +18,7 @@ last_updated: 2026-04-27
 
 1. [Project Manifest](../00_meta/PROJECT_MANIFEST.md)
 2. [Project Brief](../01_strategy/PROJECT_BRIEF.md)
-3. [GDD Master](../02_design/GDD_MASTER.md)
+3. [GDD v1.0](../02_design/GDD.md)
 4. [Prototype Scope](../05_production/PROTOTYPE_SCOPE.md)
 5. [Roadmap](../05_production/ROADMAP.md)
 6. [Assumptions And Open Questions](../00_meta/ASSUMPTIONS_AND_OPEN_QUESTIONS.md)

@@ -16,7 +16,7 @@ Turn the high-level product direction into a playable, readable, low-scope dice-
 
 1. [Project Manifest](../00_meta/PROJECT_MANIFEST.md)
 2. [Project Brief](../01_strategy/PROJECT_BRIEF.md)
-3. [GDD Master](../02_design/GDD_MASTER.md)
+3. [GDD v1.0](../02_design/GDD.md)
 4. [Core Loop And Systems](../02_design/CORE_LOOP_AND_SYSTEMS.md)
 5. [Board Map System](../02_design/BOARD_MAP_SYSTEM.md)
 6. [Dice System](../02_design/DICE_SYSTEM.md)

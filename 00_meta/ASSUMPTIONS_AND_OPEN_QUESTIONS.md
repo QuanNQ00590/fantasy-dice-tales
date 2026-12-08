@@ -1,5 +1,8 @@
 # Assumptions And Open Questions
 
+> ⚠️ **SUPERSEDED (2026-12-08):** các giả định/câu hỏi dưới đây đã được giải quyết trong [`02_design/GDD.md`](../02_design/GDD.md) và [`00_meta/DECISION_LOG.md`](DECISION_LOG.md).  
+> Tài liệu này chỉ còn giá trị lịch sử; không dùng để implement.
+
 ## Current Assumptions
 
 - Game is mobile-first portrait orientation unless later changed.

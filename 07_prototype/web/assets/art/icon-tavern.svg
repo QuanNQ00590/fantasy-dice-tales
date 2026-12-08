@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#d99a2b"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a86a3a"/><stop offset="1" stop-color="#6b3f22"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff4ff"/><stop offset="0.5" stop-color="#5fd0f0"/>
+      <stop offset="1" stop-color="#2f6fd0"/>
+    </linearGradient>
+    </defs>
+        <path d="M16 24 L44 24 L44 52 Q44 56 40 56 L20 56 Q16 56 16 52Z" fill="#8a5a3a" stroke="#4a2a18" stroke-width="3"/>
+        <path d="M44 30 Q54 30 54 40 Q54 50 44 50" fill="none" stroke="#4a2a18" stroke-width="4"/>
+        <path d="M22 32 L38 32 L38 40 L22 40Z" fill="#f7e6c4" opacity="0.9"/>
+        <path d="M16 20 Q22 14 28 20 Q34 14 40 20 Q46 14 50 20" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="26" cy="47" r="3" fill="#ffd166"/>
+        <circle cx="36" cy="47" r="3" fill="#ffd166"/>
+        </svg>

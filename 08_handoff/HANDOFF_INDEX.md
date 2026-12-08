@@ -1,16 +1,16 @@
 ---
 doc_id: handoff_index
-version: 0.1.0
-status: draft
+version: 1.0.0
+status: active
 owner: product_design
-last_updated: 2026-04-27
+last_updated: 2026-12-08
 ---
 
 # Handoff Index
 
 ## Purpose
 
-This folder is the role-based entry point for teams receiving the pre-production package.
+This folder is the role-based entry point for teams receiving the project package.
 
 Use it when:
 
@@ -18,16 +18,26 @@ Use it when:
 - onboarding external partners who do not need to read every document in order
 - clarifying which docs are source-of-truth versus supporting references
 
+## Start Here
+
+1. [Playable build](../07_prototype/web/README.md) — run, controls, systems, tests
+2. [GDD v1.0](../02_design/GDD.md) — design source of truth
+3. [QA & Release Report](../08_handoff/QA_REPORT_v1.0.md) — test evidence, balance, gaps
+4. [Competitive Analysis 2026-12-08](../06_references/COMPETITIVE_ANALYSIS_2026-12-08.md) — Heroll / Rollite / Dice Legends benchmark
+5. [APK Teardown 2026-12-08](../06_references/APK_TEARDOWN_2026-12-08.md) — SDK, permissions, monetization signals
+6. [Decision Log](../00_meta/DECISION_LOG.md) — locked decisions
+7. [Asset Credits & IP Status](../06_references/ASSET_CREDITS.md) — what must be replaced
+
 ## Source Of Truth Order
 
-Teams should align to this order if documents appear to overlap:
+If documents appear to overlap, align to this order:
 
-1. `00_meta/PROJECT_MANIFEST.md`
-2. `01_strategy/PROJECT_BRIEF.md`
-3. `02_design/GDD_MASTER.md`
-4. discipline-specific supporting docs
-5. `05_production/PROTOTYPE_SCOPE.md`
-6. `07_prototype/web/`
+1. `02_design/GDD.md` — design, economy, UX, tech baseline
+2. `07_prototype/web/README.md` — what the build actually contains
+3. `08_handoff/QA_REPORT_v1.0.md` — verified results and known gaps
+4. `00_meta/DECISION_LOG.md` — decisions and status
+5. discipline-specific supporting docs
+6. historical drafts (`GDD_MASTER.md`, `PROJECT_MANIFEST.md`, etc.) — context only
 
 ## Team Entry Points
 
@@ -40,22 +50,26 @@ Teams should align to this order if documents appear to overlap:
 
 ## Current Project State
 
-- Stage: pre-production
-- Goal: validate the dice-board core loop before production expansion
-- Deliverable focus: aligned design intent, prototype scope, data/tracking needs, and a playable reference
+- Stage: **v1.0 playable build + P0 vertical slice**
+- Build: 6 islands, 13 tiles, boon 1/3, harbor/crew/collection/season, save, PWA
+- Tests: 23 unit tests + 5 E2E suites, all passing
+- Goal: playtest the loop and prepare soft launch
+- Not ready for: commercial launch (local save, mock IAP, VI-only UI, no CI)
 
 ## Package Boundaries
 
-This package is intended to support:
+This package supports:
 
-- concept alignment
-- prototype implementation
+- concept and design alignment
+- prototype/vertical-slice implementation
 - discipline estimation
 - dependency planning
+- internal playtesting
 
-This package is not yet intended to lock:
+This package does **not** lock:
 
-- full production content volume
+- final content volume
 - final monetization tuning
-- final liveops roadmap
-- full asset list or final technical architecture
+- live-ops calendar
+- final asset list or server architecture
+- store submission assets

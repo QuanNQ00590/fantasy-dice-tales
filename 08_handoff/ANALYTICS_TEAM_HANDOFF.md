@@ -18,7 +18,7 @@ Measure whether players understand the dice-board loop, where they drop, and whe
 2. [Tracking Plan](../04_tracking/TRACKING_PLAN.md)
 3. [Board Event Schema](../04_tracking/BOARD_EVENT_SCHEMA.csv)
 4. [Board Data Schema](../03_data/BOARD_DATA_SCHEMA.md)
-5. [GDD Master](../02_design/GDD_MASTER.md)
+5. [GDD v1.0](../02_design/GDD.md)
 
 ## Analytics Expectations
 

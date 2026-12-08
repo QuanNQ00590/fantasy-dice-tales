@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#d99a2b"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a86a3a"/><stop offset="1" stop-color="#6b3f22"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff4ff"/><stop offset="0.5" stop-color="#5fd0f0"/>
+      <stop offset="1" stop-color="#2f6fd0"/>
+    </linearGradient>
+    </defs>
+        <path d="M18 14 L46 14 L56 28 L32 56 L8 28Z" fill="url(#ice)" stroke="#1d4a8a" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M18 14 L24 28 L8 28Z" fill="#dff8ff" opacity="0.7"/>
+        <path d="M46 14 L40 28 L56 28Z" fill="#8fe0ff" opacity="0.7"/>
+        <path d="M18 14 L32 56 L46 14Z" fill="#ffffff" opacity="0.18"/>
+        <path d="M8 28 L56 28" stroke="#e8fbff" stroke-width="2" opacity="0.7"/>
+        <path d="M24 28 L32 56 L40 28Z" fill="#ffffff" opacity="0.22"/>
+        </svg>

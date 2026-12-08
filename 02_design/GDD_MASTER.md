@@ -6,6 +6,10 @@ owner: game_design
 last_updated: 2026-04-27
 ---
 
+> ⚠️ **SUPERSEDED (2026-12-08):** Tài liệu này chỉ còn giá trị lịch sử.  
+> Nguồn sự thật hiện tại là [`GDD.md`](GDD.md) — bản Production Baseline v1.0.  
+> Lý do thay thế: bản draft mô tả board đất liền/Greenvale, không khớp hướng biển/đảo đã chốt và prototype hiện tại.
+
 # GDD Master
 
 ## Executive Summary

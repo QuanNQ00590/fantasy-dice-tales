@@ -13,6 +13,9 @@ __pycache__/
 venv/
 
 # Prototype-generated validation artifacts
+07_prototype/web/tests/qa/
+07_prototype/web/tests/*.pyc
+07_prototype/web/scripts/*.pyc
 07_prototype/web/board_optimized.png
 07_prototype/web/portrait_expedition.png
 07_prototype/web/portrait_expedition_clean.png

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b4f7d"/><stop offset="1" stop-color="#101627"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#123a52"/><stop offset="1" stop-color="#061522"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35545c"/><stop offset="1" stop-color="#1b3038"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#6fe0ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6fe0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+    </defs>
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+    <rect width="1024" height="1024" fill="url(#glow)"/>
+    <circle cx="760" cy="170" r="95" fill="#bfe8ff" opacity="0.55"/>
+    <g opacity="0.35" fill="#ffffff">
+      <path d="M120 250 Q220 200 320 250 Q220 270 120 250Z"/>
+      <path d="M640 300 Q720 260 800 300 Q720 320 640 300Z"/>
+    </g>
+    <path d="M0 610 Q180 570 360 600 Q540 630 720 590 Q880 555 1024 600 L1024 1024 L0 1024Z" fill="url(#sea)"/>
+    <g opacity="0.35" fill="#0b2a3f">
+      <path d="M-20 740 Q80 690 190 710 Q120 760 40 780Z"/>
+      <path d="M850 720 Q920 680 1020 700 L1020 790 Q920 760 850 720Z"/>
+    </g>
+    <ellipse cx="512" cy="690" rx="330" ry="210" fill="#061a2a" opacity="0.45"/>
+    <path d="M210 650 C270 500 430 455 545 480 C710 515 810 590 790 690 C770 795 610 840 470 805 C330 770 200 745 210 650Z" fill="url(#land)"/>
+    <path d="M230 690 C300 640 420 620 520 640 C650 665 760 710 780 760 C700 820 560 845 450 815 C340 785 250 760 230 690Z" fill="#1a222c" opacity="0.75"/>
+    <path d="M230 660 C320 620 430 615 530 635 C650 660 740 695 775 730 C690 760 560 770 460 745 C350 718 270 700 230 660Z" fill="#6f7f86" opacity="0.45"/>
+    
+        <g>
+          <path d="M390 700 L430 420 L470 700Z" fill="#5f7f8f" opacity="0.9"/>
+          <path d="M470 720 L540 360 L600 720Z" fill="#7fe7ff" opacity="0.85"/>
+          <path d="M590 720 L640 470 L690 720Z" fill="#5f7f8f" opacity="0.9"/>
+          <path d="M525 380 L495 470 L530 460 L500 560" fill="none" stroke="#fff3b0" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M470 360 L430 250 L500 300 L540 220 L560 320 L640 270 L600 380Z" fill="#1b2a3a" opacity="0.85"/>
+        </g>
+        
+    <g opacity="0.45" fill="#d8f6ff">
+      <path d="M60 900 Q160 870 260 900 Q160 925 60 900Z"/>
+      <path d="M700 930 Q820 895 940 930 Q820 960 700 930Z"/>
+    </g>
+    <rect width="1024" height="1024" fill="none" stroke="#04101e" stroke-width="46" opacity="0.22"/>
+    </svg>

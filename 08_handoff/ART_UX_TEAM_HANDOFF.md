@@ -15,7 +15,7 @@ Create a readable, charming fantasy board presentation with strong tile clarity 
 ## Read In This Order
 
 1. [Project Manifest](../00_meta/PROJECT_MANIFEST.md)
-2. [GDD Master](../02_design/GDD_MASTER.md)
+2. [GDD v1.0](../02_design/GDD.md)
 3. [Board Map System](../02_design/BOARD_MAP_SYSTEM.md)
 4. [UI UX](../02_design/UI_UX.md)
 5. [Art Audio Direction](../02_design/ART_AUDIO_DIRECTION.md)

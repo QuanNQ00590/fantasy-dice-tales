@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#d99a2b"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a86a3a"/><stop offset="1" stop-color="#6b3f22"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bff4ff"/><stop offset="0.5" stop-color="#5fd0f0"/>
+      <stop offset="1" stop-color="#2f6fd0"/>
+    </linearGradient>
+    </defs>
+        <path d="M12 48 Q20 58 32 58 Q44 58 52 48 L46 44 L18 44Z" fill="url(#wood)" stroke="#3a2114" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M32 8 L32 44" stroke="#6b4a32" stroke-width="3"/>
+        <path d="M34 12 Q48 22 34 32Z" fill="#f7f3e8" stroke="#c9a86a" stroke-width="2"/>
+        <path d="M30 16 Q18 24 30 34Z" fill="#ffe9a8" stroke="#c9a86a" stroke-width="2"/>
+        <path d="M18 44 Q32 40 46 44" stroke="#ffd166" stroke-width="3" fill="none"/>
+        <path d="M48 8 L48 16" stroke="#e05a4f" stroke-width="3"/>
+        <path d="M48 8 L58 12 L48 16Z" fill="#e05a4f"/>
+        </svg>

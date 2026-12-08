@@ -8,6 +8,9 @@ last_updated: 2026-04-27
 
 # Project Manifest
 
+> ⚠️ **SUPERSEDED (2026-12-08):** hướng hiện tại là ocean/island hybrid mobile portrait, được chốt trong [`02_design/GDD.md`](../02_design/GDD.md).  
+> Tài liệu này giữ lại bối cảnh lịch sử của lần đổi hướng ban đầu.
+
 ## Identity
 
 - Working title: Fantasy Dice Tales
