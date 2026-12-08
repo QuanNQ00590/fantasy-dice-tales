@@ -1107,7 +1107,7 @@ Bottom nav 4 mục: **Sea, Harbor, Crew, Shop**. Collection/Season/Settings ở 
 | State | `js/store.js` + `localStorage` (`fdt-save-v1`) |
 | UI | `js/ui.js` — screens, scene, modal, tutorial |
 | Audio | Web Audio procedural (`js/audio.js`), không asset âm thanh |
-| PWA | `manifest.webmanifest` + `sw.js` (`fdt-shell-v8`) |
+| PWA | `manifest.webmanifest` + `sw.js` (`fdt-shell-v9`) |
 | Test | `node:test` (engine) + Playwright (E2E) |
 
 **Khi scale production (đề xuất, không bắt buộc cho demo):** React 19 + TypeScript + Vite + Zustand, giữ nguyên `engine/` dạng pure logic và data schema. Việc migrate UI không được làm thay đổi hành vi kinh tế.

@@ -1,5 +1,5 @@
 /* Tidebound Fortune — app shell service worker */
-const CACHE = "fdt-shell-v8";
+const CACHE = "fdt-shell-v9";
 const SHELL = [
   "./",
   "./index.html",
@@ -54,7 +54,13 @@ const SHELL = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting())
+    caches.open(CACHE)
+      .then((cache) => Promise.all(SHELL.map((url) =>
+        fetch(url, { cache: "reload" }).then((res) => {
+          if (res && res.ok) return cache.put(url, res);
+        })
+      )))
+      .then(() => self.skipWaiting())
   );
 });
 
