@@ -11,7 +11,8 @@ last_updated: 2026-12-08
 Bản chơi được của **Fantasy Dice Tales**, chạy hoàn toàn local, không cần build và không có dependency runtime.
 
 > Thiết kế: [`02_design/GDD.md`](../../02_design/GDD.md)  
-> QA report: [`08_handoff/QA_REPORT_v1.0.md`](../../08_handoff/QA_REPORT_v1.0.md)
+> QA report: [`08_handoff/QA_REPORT_v1.0.md`](../../08_handoff/QA_REPORT_v1.0.md)  
+> Playtest guide: [`08_handoff/PLAYTEST_GUIDE_v1.0.md`](../../08_handoff/PLAYTEST_GUIDE_v1.0.md)
 
 ## Chạy game
 
