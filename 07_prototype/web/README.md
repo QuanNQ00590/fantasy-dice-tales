@@ -15,6 +15,8 @@ Bản chơi được của **Fantasy Dice Tales**, chạy hoàn toàn local, kh�
 
 ## Chạy game
 
+**Live demo:** <https://quannq00590.github.io/fantasy-dice-tales/>
+
 Cách khuyến nghị (PWA + service worker + audio hoạt động đầy đủ):
 
 ```bash

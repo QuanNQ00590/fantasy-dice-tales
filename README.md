@@ -7,6 +7,10 @@ Theme: ocean/island fantasy adventure · portrait mobile · dice-board traversal
 
 ## Play the build
 
+**Live demo (mobile-friendly):** <https://quannq00590.github.io/fantasy-dice-tales/>
+
+Or run locally:
+
 ```bash
 cd 07_prototype/web
 python -m http.server 8123

@@ -331,7 +331,7 @@
           '<button class="quick-card" data-action="modal:season"><span>🎫</span><b>Mùa 1 · T' + S.seasonTierReached() + "</b><small>" + fmt(s.season.points) + " điểm mùa</small></button>" +
         "</div>" +
 
-        '<p class="footnote">Bản demo dùng asset tạm. Mọi hệ thống đã chạy local, có save tự động.</p>' +
+        '<p class="footnote">Art SVG first-party. Mọi hệ thống chạy local, có save tự động.</p>' +
       "</section>"
     );
   }
@@ -972,7 +972,7 @@
     '<input type="file" id="importFile" accept="application/json" hidden>' +
     '<div class="danger-zone"><b>Vùng nguy hiểm</b><p>Reset sẽ xoá toàn bộ tiến trình local.</p>' +
       '<button class="btn danger" data-action="reset-open">Reset game</button></div>' +
-    '<p class="footnote">Save key: ' + B.saveKey + " · " + s.stats.rolls + " lượt gieo · " + s.stats.islands + " chuyến hoàn thành.<br>Asset đang dùng là placeholder tạm, sẽ thay trước phát hành.</p>";
+    '<p class="footnote">Save key: ' + B.saveKey + " · " + s.stats.rolls + " lượt gieo · " + s.stats.islands + " chuyến hoàn thành.<br>Art SVG first-party; PWA offline sau lần tải đầu.</p>";
   }
 
   function toggleRow(key, title, sub, on) {
@@ -996,7 +996,7 @@
   /* ------------------------------------------------------------------ */
 
   var TUT = {
-    0: { text: "Chào mừng đến Tidebound Fortune. Bạn sẽ gieo xúc xắc để đưa con tàu qua ba hòn đảo, thu cổ vật và dựng lại bến cảng.", btn: "Bắt đầu" },
+    0: { text: "Chào mừng đến Tidebound Fortune. Bạn sẽ gieo xúc xắc để đưa con tàu qua sáu hòn đảo, thu cổ vật và dựng lại bến cảng.", btn: "Bắt đầu" },
     1: { target: '[data-tour="island-shoals"]', text: "Chạm vào hòn đảo được khoanh sáng để chọn chuyến đi đầu tiên.", pos: "top" },
     2: { target: '[data-tour="sail"]', text: "Bấm Ra khơi. Chuyến mở đầu chỉ có 6 ô, đủ để học mọi thứ.", pos: "top" },
     3: { target: '[data-tour="roll"]', text: "Gieo xúc xắc. Mỗi lượt tốn 1 dice; tàu chỉ đi theo đường nối.", pos: "top" },

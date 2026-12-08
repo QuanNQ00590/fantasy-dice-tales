@@ -42,7 +42,7 @@ Bản v1.0 đã thay thế prototype 2 commit bằng một game web hoàn chỉn
 | Save key | `fdt-save-v1` |
 | Version | 1 |
 | Runtime | Vanilla JS classic scripts, không dependency, không build |
-| PWA | manifest + icon 192/512/maskable + service worker `fdt-shell-v7` |
+| PWA | manifest + icon 192/512/maskable + service worker `fdt-shell-v8` |
 | Test | Node `node:test` + Playwright Python |
 
 ---

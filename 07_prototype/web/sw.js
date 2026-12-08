@@ -1,5 +1,5 @@
 /* Tidebound Fortune — app shell service worker */
-const CACHE = "fdt-shell-v7";
+const CACHE = "fdt-shell-v8";
 const SHELL = [
   "./",
   "./index.html",
